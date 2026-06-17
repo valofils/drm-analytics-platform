@@ -1,0 +1,5 @@
+iso3,country,threshold_used,current_state,day_1,day_2,day_3,day_4,day_5,day_6,day_7,first_breach_day,peak_score,forecast_state
+PHL,Philippines,7.0,ACTIVATE,8.25,8.77,7.67,8.72,10.0,7.81,6.4,1.0,10.0,BREACH EXPECTED
+BGD,Bangladesh,6.0,MONITOR,2.63,2.66,3.96,4.47,3.39,3.78,2.58,,4.47,BELOW THRESHOLD
+MOZ,Mozambique,6.0,WATCH,3.14,3.24,2.81,2.74,1.67,2.68,3.56,,3.56,BELOW THRESHOLD
+MDG,Madagascar,6.0,MONITOR,0.0,1.0,0.89,0.62,0.0,1.42,1.18,,1.42,BELOW THRESHOLD

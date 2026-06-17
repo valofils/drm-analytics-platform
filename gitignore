@@ -1,0 +1,30 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Data directories (large files — download locally via data_loader.py)
+data/raw/
+data/rasters/
+data/shapefiles/
+
+# Processed outputs (reproducible from scripts)
+data/processed/
+
+# Streamlit cache
+.streamlit/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Secrets
+.env
+*.key

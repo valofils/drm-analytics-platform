@@ -1,0 +1,5 @@
+iso3,country,hazard_index,svi_weighted,lack_of_coping,coping_score,composite_risk,risk_class
+MDG,Madagascar,4.3,7.872892741061755,7.5,10.0,10.0,Critical
+MOZ,Mozambique,5.64,7.567863247863248,7.2,7.692307692307693,9.89,Critical
+BGD,Bangladesh,5.22,2.8204059040590406,6.8,4.615384615384613,5.53,High
+PHL,Philippines,9.61,1.3816842105263158,6.2,0.0,0.0,Low

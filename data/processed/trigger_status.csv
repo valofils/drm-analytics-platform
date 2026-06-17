@@ -1,0 +1,5 @@
+iso3,country,hazard_index,gdacs_alert_score,population_density_score,trigger_score,aa_state,threshold_used
+PHL,Philippines,9.61,5.0,10.0,8.25,ACTIVATE,7.0
+MOZ,Mozambique,5.64,5.0,1.2817851582771147,3.14,WATCH,6.0
+BGD,Bangladesh,5.22,0.0,9.273482096523093,2.63,MONITOR,6.0
+MDG,Madagascar,4.3,0.0,0.0,0.0,MONITOR,6.0

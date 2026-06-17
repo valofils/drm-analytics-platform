@@ -1,0 +1,5 @@
+iso3,country,total_population,composite_risk,risk_class,aa_state,risk_weight,aa_mult,alloc_score,allocation_pct,recommended_activities
+MOZ,Mozambique,11700000,9.89,Critical,WATCH,1.0,1.05,10.385,43.3,Emergency Operations | Surge Deployment | Cluster Coordination | Anticipatory Cash Transfer
+MDG,Madagascar,9230000,10.0,Critical,MONITOR,1.0,1.0,10.0,41.7,Emergency Operations | Surge Deployment | Cluster Coordination | Anticipatory Cash Transfer
+BGD,Bangladesh,27100000,5.53,High,MONITOR,0.65,1.0,3.595,15.0,Early Warning Systems | Contingency Stock Pre-positioning | Capacity Building | Community Preparedness
+PHL,Philippines,28500000,0.0,Low,ACTIVATE,0.1,1.5,0.0,0.0,Baseline Monitoring | DRR Mainstreaming
